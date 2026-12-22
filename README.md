@@ -25,12 +25,14 @@ Estimates are for early planning. Verify all dimensions, engineering, supplier p
 
 This app stores projects and sketch uploads locally. The repository download contains only the app files and a fresh-start package; it does not include any saved project data or sketches.
 
-## Pink standalone website
+## Website
 
-A browser-only, three-page SmartBuild version with prices for 19 cities that update by themselves. It runs locally in Edge or Chrome without publishing it as a website.
+**[Open SmartBuild](https://shahanmohammed07.github.io/SmartBuild/)**
 
-- [Open the website source](SmartBuild_Website/SmartBuild%20Pink%20Website.html)
-- [Website setup and price-update instructions](SmartBuild_Website/README.md)
+A browser-only, three-page SmartBuild version with prices for 19 cities that update by themselves. Projects are saved in each visitor's own browser and are not uploaded.
+
+- [Website source](index.html)
+- [Website setup and price-update instructions](WEBSITE.md)
 - [How the automatic prices work](updater/README.md)
 
 [![Update prices](https://github.com/shahanmohammed07/SmartBuild/actions/workflows/update-prices.yml/badge.svg)](https://github.com/shahanmohammed07/SmartBuild/actions/workflows/update-prices.yml)

@@ -1,10 +1,12 @@
-# SmartBuild Pink Website
+# SmartBuild website
 
-This is a private, single-file website for your own computer. It does not need Python, an installer, a terminal, a server or GitHub. The last prices it collected work offline; an internet connection is needed to get newer ones.
+Open it at **https://shahanmohammed07.github.io/SmartBuild/**. The site is one file, `index.html`, and needs no installer or account. The last prices it collected work offline; an internet connection is needed to get newer ones.
 
 ## Open it
 
-Double-click `SmartBuild Pink Website.html` and open it with Edge or Chrome. Create a project in the browser. The browser address will begin with `file:///`; there is no public web link.
+Use the link above, or download the repository and double-click `index.html` to use it offline. Anyone with the link can open the site, but each person sees only the projects saved in their own browser.
+
+Projects made in an older downloaded copy do not appear at the link by themselves. Use **Export my backup** in the old copy, then **Import backup** on the website. Importing replaces the projects already saved there.
 
 The top navigation has three pages: **About** explains the estimator, **New project** collects the building details, and **Your projects** contains saved projects, estimates, sketches and backup controls.
 
@@ -23,7 +25,7 @@ The scanner creates **suggestions**, not verified quantities. Review all detecte
 
 ## Prices that update themselves
 
-The site loads `data/prices.json` from this repository when it opens and every six hours while it stays open. That file is refreshed daily by the [price updater](../updater/README.md).
+The site loads `data/prices.json` from this repository when it opens and every six hours while it stays open. That file is refreshed daily by the [price updater](updater/README.md).
 
 | Price | Source | How often it changes |
 | --- | --- | --- |
