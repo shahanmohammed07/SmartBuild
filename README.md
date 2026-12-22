@@ -27,7 +27,12 @@ This app stores projects and sketch uploads locally. The repository download con
 
 ## Pink standalone website
 
-A browser-only, three-page SmartBuild version with city-based rates and a monthly official-price update workflow. It runs locally in Edge or Chrome without publishing it as a website.
+A browser-only, three-page SmartBuild version with prices for 19 cities that update by themselves. It runs locally in Edge or Chrome without publishing it as a website.
 
 - [Open the website source](SmartBuild_Website/SmartBuild%20Pink%20Website.html)
 - [Website setup and price-update instructions](SmartBuild_Website/README.md)
+- [How the automatic prices work](updater/README.md)
+
+[![Update prices](https://github.com/shahanmohammed07/SmartBuild/actions/workflows/update-prices.yml/badge.svg)](https://github.com/shahanmohammed07/SmartBuild/actions/workflows/update-prices.yml)
+
+The Windows app above does not use the automatic prices yet; its rates are edited by hand.

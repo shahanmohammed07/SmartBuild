@@ -1,6 +1,6 @@
 # SmartBuild Pink Website
 
-This is a private, single-file website for your own computer. It does not need Python, an installer, a terminal, a server or GitHub. The official benchmark works offline; an internet connection is needed for the live rebar listings.
+This is a private, single-file website for your own computer. It does not need Python, an installer, a terminal, a server or GitHub. The last prices it collected work offline; an internet connection is needed to get newer ones.
 
 ## Open it
 
@@ -21,16 +21,24 @@ For drawings without units, enter a known building width represented across the 
 
 The scanner creates **suggestions**, not verified quantities. Review all detected dimensions, wall lengths and openings; linework, symbols, layer conventions and scales vary between drawings.
 
-The home page includes an Iraqi construction-material benchmark from the latest official bulletin I found (October 2026). It is a monthly national reference, not a live Baghdad quote. The expandable live rebar panel reloads the supplier listings when opened and once a day while the site is open. Listings include multiple Iraqi cities and may not be current or delivered to Baghdad. Use the quote form to enter a checked supplier price, select a project and price class, and apply it to Reinforcing steel. SmartBuild converts tonnes to kilograms, saves the supplier/city/date with the project rate, and includes the source in the CSV export. Check currencies and delivery terms before applying the quote. Other materials remain on the official monthly benchmark. Starter estimate rates are examples; replace them with local supplier quotations and confirm currency, unit, quality, delivery and tax. This is an early concept estimator, not a structural design tool or construction-ready quantity survey.
+## Prices that update themselves
 
+The site loads `data/prices.json` from this repository when it opens and every six hours while it stays open. That file is refreshed daily by the [price updater](../updater/README.md).
 
-## Governorate prices and project city
+| Price | Source | How often it changes |
+| --- | --- | --- |
+| Rebar in Erbil, Sulaymaniyah, Basra, Nasiriyah, Hillah and Karbala | Median of mill prices on Al Hadeed Online, without transport | Daily check |
+| Rebar in Duhok and Halabja | The nearest listed market (Erbil and Sulaymaniyah) | Daily check |
+| Other materials in the 15 governorates with official local data | **Estimate:** 2025 city average moved by the official national change | Monthly |
+| Other materials in Erbil, Duhok, Sulaymaniyah and Halabja | Official Iraq-wide average, because no local figure is published | Monthly |
+| Daily wages | Official wages per governorate; Iraq average for the Kurdistan Region | Monthly |
 
-The home page includes the official 2025 Iraqi-origin construction material averages by governorate and a comparison for all 19 governorate centers. The table was published in February 2026, displays IQD, and uses October 2026 official Iraq-wide monthly figures as explicitly labeled fallbacks when a governorate value is absent. The official 2025 city table includes 15 governorates; Erbil, Duhok, Sulaymaniyah and Halabja have no separate local values in that table.
+Every price on the page shows its source and date. In a project, only rates that follow these sources are updated. A rate you edit, or a supplier quote you apply, is never overwritten. USD projects are converted at the collected market rate.
 
-Choose a city when creating a project, or change it in the estimate view. Available local rates for reinforcing steel, large concrete block, ordinary floor tile, wood doors and aluminium windows are loaded into the matching estimate lines. The published table reports one Iraqi-origin average per material, so the same value starts in Normal, Medium and Expensive until edited. Other estimate lines remain starter allowances where the official city table does not provide a comparable unit. City rates are in IQD; choose IQD for automatic application.
+Reinforcing steel, 20 cm block, ceramic tile, doors and windows follow published prices. The other estimate lines are starter examples; replace them with local quotes.
 
+Inside each project you can also compare the materials total across all 19 cities, add a labour cost from official wages, and see how much the last price update moved the estimate.
 
-## Monthly official price refresh
+If the automatic update ever stops, open **Enter bulletin prices by hand (backup)** on the home page.
 
-On the home page, open **Update project prices from a new monthly bulletin**. Follow the official COSIT PDF link, then enter the Iraqi-origin rates and bulletin month for block, rebar, tile, doors and windows. SmartBuild saves these monthly values in this browser, uses them as the newest national rates across city price boards, and updates only project estimate rates that still cite the official benchmark. Manually edited rates and supplier quotes stay intact. The official COSIT publication is a PDF and does not expose a live data feed, so the website cannot automatically fetch or parse future bulletins; this update step is manual. The linked PDF is the October 2026 bulletin until COSIT publishes a newer report and the link is changed accordingly.
+This is an early concept estimator, not a structural design tool or construction-ready quantity survey.
