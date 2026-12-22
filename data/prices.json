@@ -15,24 +15,58 @@
   },
   "2026-11": {
    "ai": false
+  },
+  "2026-09": {
+   "ai": false
+  },
+  "2026-07": {
+   "ai": false
+  },
+  "2026-05": {
+   "ai": false
+  },
+  "2026-03": {
+   "ai": false
   }
  },
  "status": {
   "official": {
-   "checkedAt": "2026-12-23T02:45:00+03:00",
+   "checkedAt": "2026-12-23T02:50:11+03:00",
    "ok": true,
-   "message": "2026-11: newest bulletin read",
-   "lastSuccess": "2026-12-23T02:45:00+03:00"
+   "message": "2026-09: 21 prices, 21 confirmed; 2026-07: 21 prices, 21 confirmed; 2026-05: 21 prices, 21 confirmed; 2026-03: 20 prices, 20 confirmed",
+   "lastSuccess": "2026-12-23T02:50:11+03:00"
   },
   "rebar": {
-   "checkedAt": "2026-12-23T02:45:00+03:00",
+   "checkedAt": "2026-12-23T02:50:11+03:00",
    "ok": true,
    "message": "20 supplier prices, 6 cities",
-   "lastSuccess": "2026-12-23T02:45:00+03:00"
+   "lastSuccess": "2026-12-23T02:50:11+03:00"
   }
  },
  "history": {
   "national": {
+   "2026-02": {
+    "ordinaryBrick": 157000,
+    "jumhouriBrick": 205000,
+    "thermostone": 1825000,
+    "largeBlock": 633000,
+    "mediumBlock": 537000,
+    "smallBlock": 457000,
+    "ordinaryCement": 105000,
+    "resistantCement": 122000,
+    "whiteCement": 198000,
+    "gypsum": 130000,
+    "rebar": 972000,
+    "blackSand": 17000,
+    "redSand": 18000,
+    "ordinaryGravel": 20000,
+    "ordinaryTile": 10000,
+    "woodDoor": 95000,
+    "woodSheetDoor": 136000,
+    "steelDoor": 92000,
+    "steelWindow": 78000,
+    "aluminumWindow": 90000
+   },
    "2026-03": {
     "ordinaryBrick": 160000,
     "jumhouriBrick": 214000,
@@ -48,7 +82,6 @@
     "blackSand": 16000,
     "redSand": 19000,
     "ordinaryGravel": 20000,
-    "crushedGravel": 23000,
     "ordinaryTile": 8000,
     "woodDoor": 98000,
     "woodSheetDoor": 135000,
@@ -176,6 +209,7 @@
     "jumhouriBrick": 247000,
     "thermostone": 1878000,
     "largeBlock": 663000,
+    "mediumBlock": 557000,
     "smallBlock": 495000,
     "ordinaryCement": 132000,
     "resistantCement": 148000,
@@ -3027,5 +3061,5 @@
   "by": "rules",
   "facts": "Official Iraq-wide averages for 2026-11, compared with the month before:\n- Steel door: 103,000 IQD per m², down 6.4%\n- Jumhouri brick: 300,000 IQD per 1,000 pieces, down 6.2%\n- Teak (saj) wood door: 135,000 IQD per m², down 5.6%\n- Black sand: 19,000 IQD per m³, up 5.6%\n- Red sand: 21,000 IQD per m³, down 4.5%\n- Ordinary gravel: 21,000 IQD per m³, down 4.5%\nLatest rebar prices at the mill, IQD per tonne:\n- Hillah: 910,000\n- Karbala: 910,000\n- Nasiriyah: 900,000\n- Basra: 905,000\n- Erbil: 916,500\n- Sulaymaniyah: 912,500"
  },
- "generatedAt": "2026-12-23T02:45:00+03:00"
+ "generatedAt": "2026-12-23T02:50:11+03:00"
 }
