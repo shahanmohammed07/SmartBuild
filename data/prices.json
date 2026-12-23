@@ -27,24 +27,124 @@
   },
   "2026-03": {
    "ai": false
+  },
+  "2026-02": {
+   "ai": false
+  },
+  "2026-01": {
+   "ai": false
+  },
+  "2025-12": {
+   "ai": false
+  },
+  "2025-11": {
+   "ai": false
   }
  },
  "status": {
   "official": {
-   "checkedAt": "2026-12-23T02:50:11+03:00",
+   "checkedAt": "2026-12-23T15:30:15+03:00",
    "ok": true,
-   "message": "2026-09: 21 prices, 21 confirmed; 2026-07: 21 prices, 21 confirmed; 2026-05: 21 prices, 21 confirmed; 2026-03: 20 prices, 20 confirmed",
-   "lastSuccess": "2026-12-23T02:50:11+03:00"
+   "message": "2026-02: 20 prices, 20 confirmed; 2026-01: 20 prices, 20 confirmed; 2025-12: 20 prices, 20 confirmed; 2025-11: 20 prices, 20 confirmed",
+   "lastSuccess": "2026-12-23T15:30:15+03:00"
   },
   "rebar": {
-   "checkedAt": "2026-12-23T02:50:11+03:00",
+   "checkedAt": "2026-12-23T15:30:15+03:00",
    "ok": true,
    "message": "20 supplier prices, 6 cities",
-   "lastSuccess": "2026-12-23T02:50:11+03:00"
+   "lastSuccess": "2026-12-23T15:30:15+03:00"
   }
  },
  "history": {
   "national": {
+   "2025-10": {
+    "ordinaryBrick": 155000,
+    "jumhouriBrick": 214000,
+    "thermostone": 1790000,
+    "largeBlock": 632000,
+    "mediumBlock": 543000,
+    "smallBlock": 460000,
+    "ordinaryCement": 109000,
+    "resistantCement": 123000,
+    "whiteCement": 199000,
+    "gypsum": 129000,
+    "rebar": 988000,
+    "blackSand": 18000,
+    "redSand": 22000,
+    "ordinaryGravel": 22000,
+    "ordinaryTile": 11000,
+    "woodDoor": 100000,
+    "woodSheetDoor": 137000,
+    "steelDoor": 92000,
+    "steelWindow": 77000,
+    "aluminumWindow": 90000
+   },
+   "2025-11": {
+    "ordinaryBrick": 160000,
+    "jumhouriBrick": 216000,
+    "thermostone": 1859000,
+    "largeBlock": 637000,
+    "mediumBlock": 548000,
+    "smallBlock": 470000,
+    "ordinaryCement": 108000,
+    "resistantCement": 124000,
+    "whiteCement": 200000,
+    "gypsum": 133000,
+    "rebar": 989000,
+    "blackSand": 18000,
+    "redSand": 22000,
+    "ordinaryGravel": 22000,
+    "ordinaryTile": 10000,
+    "woodDoor": 100000,
+    "woodSheetDoor": 136000,
+    "steelDoor": 91000,
+    "steelWindow": 77000,
+    "aluminumWindow": 89000
+   },
+   "2025-12": {
+    "ordinaryBrick": 157000,
+    "jumhouriBrick": 214000,
+    "thermostone": 1840000,
+    "largeBlock": 632000,
+    "mediumBlock": 542000,
+    "smallBlock": 483000,
+    "ordinaryCement": 109000,
+    "resistantCement": 123000,
+    "whiteCement": 196000,
+    "gypsum": 132000,
+    "rebar": 989000,
+    "blackSand": 18000,
+    "redSand": 21000,
+    "ordinaryGravel": 22000,
+    "ordinaryTile": 10000,
+    "woodDoor": 100000,
+    "woodSheetDoor": 135000,
+    "steelDoor": 90000,
+    "steelWindow": 79000,
+    "aluminumWindow": 89000
+   },
+   "2026-01": {
+    "ordinaryBrick": 159000,
+    "jumhouriBrick": 214000,
+    "thermostone": 1833000,
+    "largeBlock": 630000,
+    "mediumBlock": 543000,
+    "smallBlock": 467000,
+    "ordinaryCement": 104000,
+    "resistantCement": 125000,
+    "whiteCement": 199000,
+    "gypsum": 130000,
+    "rebar": 979000,
+    "blackSand": 17000,
+    "redSand": 20000,
+    "ordinaryGravel": 22000,
+    "ordinaryTile": 10000,
+    "woodDoor": 97000,
+    "woodSheetDoor": 137000,
+    "steelDoor": 92000,
+    "steelWindow": 78000,
+    "aluminumWindow": 90000
+   },
    "2026-02": {
     "ordinaryBrick": 157000,
     "jumhouriBrick": 205000,
@@ -276,14 +376,14 @@
    "2026-12-23": {
     "babil": 910000,
     "karbala": 910000,
-    "dhiqar": 900000,
+    "dhiqar": 896000,
     "basra": 905000,
-    "erbil": 916500,
-    "sulaymaniyah": 912500
+    "erbil": 917000,
+    "sulaymaniyah": 913000
    }
   },
   "fx": {
-   "2026-12-23": 1682
+   "2026-12-23": 1683
   }
  },
  "official": {
@@ -662,7 +762,7 @@
   }
  },
  "fx": {
-  "usdIqd": 1682,
+  "usdIqd": 1683,
   "date": "2026-12-23",
   "source": "https://alhadeedonline.com/en"
  },
@@ -680,8 +780,8 @@
     "suppliers": 1
    },
    "dhiqar": {
-    "amount": 900000,
-    "date": "2026-12-14",
+    "amount": 896000,
+    "date": "2026-12-23",
     "suppliers": 1
    },
    "basra": {
@@ -690,24 +790,34 @@
     "suppliers": 3
    },
    "erbil": {
-    "amount": 916500,
+    "amount": 917000,
     "date": "2026-12-21",
     "suppliers": 4
    },
    "sulaymaniyah": {
-    "amount": 912500,
+    "amount": 913000,
     "date": "2026-12-16",
     "suppliers": 8
    }
   },
   "offers": [
    {
+    "supplier": "Furat Al-Khair",
+    "city": "Nasiriyah",
+    "price": 896000,
+    "currency": "IQD",
+    "date": "2026-12-23",
+    "iqd": 896000,
+    "cityId": "dhiqar",
+    "outlier": false
+   },
+   {
     "supplier": "Erbil Steel",
     "city": "Erbil",
     "price": 545,
     "currency": "USD",
     "date": "2026-12-21",
-    "iqd": 916690,
+    "iqd": 917235,
     "cityId": "erbil",
     "outlier": false
    },
@@ -717,7 +827,7 @@
     "price": 545,
     "currency": "USD",
     "date": "2026-12-21",
-    "iqd": 916690,
+    "iqd": 917235,
     "cityId": "erbil",
     "outlier": false
    },
@@ -727,7 +837,7 @@
     "price": 455,
     "currency": "USD",
     "date": "2026-12-20",
-    "iqd": 765310,
+    "iqd": 765765,
     "cityId": null,
     "outlier": false
    },
@@ -737,7 +847,7 @@
     "price": 535,
     "currency": "USD",
     "date": "2026-12-16",
-    "iqd": 899870,
+    "iqd": 900405,
     "cityId": "sulaymaniyah",
     "outlier": false
    },
@@ -747,7 +857,7 @@
     "price": 540,
     "currency": "USD",
     "date": "2026-12-16",
-    "iqd": 908280,
+    "iqd": 908820,
     "cityId": "erbil",
     "outlier": false
    },
@@ -757,7 +867,7 @@
     "price": 512,
     "currency": "USD",
     "date": "2026-12-14",
-    "iqd": 861184,
+    "iqd": 861696,
     "cityId": "sulaymaniyah",
     "outlier": false
    },
@@ -782,22 +892,12 @@
     "outlier": false
    },
    {
-    "supplier": "Furat Al-Khair",
-    "city": "Nasiriyah",
-    "price": 900000,
-    "currency": "IQD",
-    "date": "2026-12-14",
-    "iqd": 900000,
-    "cityId": "dhiqar",
-    "outlier": false
-   },
-   {
     "supplier": "Med Steel",
     "city": "Erbil",
     "price": 550,
     "currency": "USD",
     "date": "2026-12-14",
-    "iqd": 925100,
+    "iqd": 925650,
     "cityId": "erbil",
     "outlier": false
    },
@@ -807,7 +907,7 @@
     "price": 545,
     "currency": "USD",
     "date": "2026-12-14",
-    "iqd": 916690,
+    "iqd": 917235,
     "cityId": "sulaymaniyah",
     "outlier": false
    },
@@ -837,7 +937,7 @@
     "price": 995,
     "currency": "USD",
     "date": "2026-12-14",
-    "iqd": 1673590,
+    "iqd": 1674585,
     "cityId": "erbil",
     "outlier": true
    },
@@ -847,7 +947,7 @@
     "price": 540,
     "currency": "USD",
     "date": "2026-12-14",
-    "iqd": 908280,
+    "iqd": 908820,
     "cityId": "sulaymaniyah",
     "outlier": false
    },
@@ -867,7 +967,7 @@
     "price": 545,
     "currency": "USD",
     "date": "2026-12-14",
-    "iqd": 916690,
+    "iqd": 917235,
     "cityId": "sulaymaniyah",
     "outlier": false
    },
@@ -877,7 +977,7 @@
     "price": 530,
     "currency": "USD",
     "date": "2026-12-14",
-    "iqd": 891460,
+    "iqd": 891990,
     "cityId": "sulaymaniyah",
     "outlier": false
    },
@@ -2347,8 +2447,8 @@
     "basis": "national"
    },
    "rebar": {
-    "amount": 900000,
-    "date": "2026-12-14",
+    "amount": 896000,
+    "date": "2026-12-23",
     "basis": "live",
     "market": "Nasiriyah"
    },
@@ -2690,7 +2790,7 @@
     "basis": "national"
    },
    "rebar": {
-    "amount": 916500,
+    "amount": 917000,
     "date": "2026-12-21",
     "basis": "live",
     "market": "Erbil"
@@ -2793,7 +2893,7 @@
     "basis": "national"
    },
    "rebar": {
-    "amount": 916500,
+    "amount": 917000,
     "date": "2026-12-21",
     "basis": "nearest",
     "market": "Erbil"
@@ -2896,7 +2996,7 @@
     "basis": "national"
    },
    "rebar": {
-    "amount": 912500,
+    "amount": 913000,
     "date": "2026-12-16",
     "basis": "live",
     "market": "Sulaymaniyah"
@@ -2999,7 +3099,7 @@
     "basis": "national"
    },
    "rebar": {
-    "amount": 912500,
+    "amount": 913000,
     "date": "2026-12-16",
     "basis": "nearest",
     "market": "Sulaymaniyah"
@@ -3057,9 +3157,9 @@
   }
  },
  "note": {
-  "text": "In November 2026, 16 official material prices fell, 2 rose and 2 did not change. Rebar at the mill now runs from 900,000 IQD per tonne in Nasiriyah to 916,500 in Erbil.",
+  "text": "In November 2026, 16 official material prices fell, 2 rose and 2 did not change. Rebar at the mill now runs from 896,000 IQD per tonne in Nasiriyah to 917,000 in Erbil.",
   "by": "rules",
-  "facts": "Official Iraq-wide averages for 2026-11, compared with the month before:\n- Steel door: 103,000 IQD per m², down 6.4%\n- Jumhouri brick: 300,000 IQD per 1,000 pieces, down 6.2%\n- Teak (saj) wood door: 135,000 IQD per m², down 5.6%\n- Black sand: 19,000 IQD per m³, up 5.6%\n- Red sand: 21,000 IQD per m³, down 4.5%\n- Ordinary gravel: 21,000 IQD per m³, down 4.5%\nLatest rebar prices at the mill, IQD per tonne:\n- Hillah: 910,000\n- Karbala: 910,000\n- Nasiriyah: 900,000\n- Basra: 905,000\n- Erbil: 916,500\n- Sulaymaniyah: 912,500"
+  "facts": "Official Iraq-wide averages for 2026-11, compared with the month before:\n- Steel door: 103,000 IQD per m², down 6.4%\n- Jumhouri brick: 300,000 IQD per 1,000 pieces, down 6.2%\n- Teak (saj) wood door: 135,000 IQD per m², down 5.6%\n- Black sand: 19,000 IQD per m³, up 5.6%\n- Red sand: 21,000 IQD per m³, down 4.5%\n- Ordinary gravel: 21,000 IQD per m³, down 4.5%\nLatest rebar prices at the mill, IQD per tonne:\n- Hillah: 910,000\n- Karbala: 910,000\n- Nasiriyah: 896,000\n- Basra: 905,000\n- Erbil: 917,000\n- Sulaymaniyah: 913,000"
  },
- "generatedAt": "2026-12-23T02:50:11+03:00"
+ "generatedAt": "2026-12-23T15:30:15+03:00"
 }
