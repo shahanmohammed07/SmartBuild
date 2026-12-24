@@ -39,24 +39,99 @@
   },
   "2025-11": {
    "ai": false
+  },
+  "2025-10": {
+   "ai": false
+  },
+  "2025-09": {
+   "ai": false
+  },
+  "2025-08": {
+   "ai": false
   }
  },
  "status": {
   "official": {
-   "checkedAt": "2026-12-23T15:30:15+03:00",
+   "checkedAt": "2026-12-24T15:38:55+03:00",
    "ok": true,
-   "message": "2026-02: 20 prices, 20 confirmed; 2026-01: 20 prices, 20 confirmed; 2025-12: 20 prices, 20 confirmed; 2025-11: 20 prices, 20 confirmed",
-   "lastSuccess": "2026-12-23T15:30:15+03:00"
+   "message": "2025-10: 20 prices, 20 confirmed; 2025-09: 20 prices, 20 confirmed; 2025-08: 20 prices, 20 confirmed; skipped 2025-07: unsupported operand type(s) for /: 'int' and 'NoneType'",
+   "lastSuccess": "2026-12-24T15:38:55+03:00"
   },
   "rebar": {
-   "checkedAt": "2026-12-23T15:30:15+03:00",
+   "checkedAt": "2026-12-24T15:38:55+03:00",
    "ok": true,
    "message": "20 supplier prices, 6 cities",
-   "lastSuccess": "2026-12-23T15:30:15+03:00"
+   "lastSuccess": "2026-12-24T15:38:55+03:00"
   }
  },
  "history": {
   "national": {
+   "2025-07": {
+    "ordinaryBrick": 156000,
+    "jumhouriBrick": 204000,
+    "thermostone": 1855000,
+    "largeBlock": 633000,
+    "mediumBlock": 550000,
+    "smallBlock": 474000,
+    "ordinaryCement": 111000,
+    "resistantCement": 125000,
+    "whiteCement": 201000,
+    "gypsum": 132000,
+    "rebar": 988000,
+    "blackSand": 16000,
+    "redSand": 20000,
+    "ordinaryGravel": 20000,
+    "ordinaryTile": 12000,
+    "woodDoor": 100000,
+    "woodSheetDoor": 136000,
+    "steelDoor": 91000,
+    "steelWindow": 77000,
+    "aluminumWindow": 95000
+   },
+   "2025-08": {
+    "ordinaryBrick": 155000,
+    "jumhouriBrick": 215000,
+    "thermostone": 1835000,
+    "largeBlock": 638000,
+    "mediumBlock": 547000,
+    "smallBlock": 462000,
+    "ordinaryCement": 111000,
+    "resistantCement": 125000,
+    "whiteCement": 205000,
+    "gypsum": 129000,
+    "rebar": 983000,
+    "blackSand": 16000,
+    "redSand": 20000,
+    "ordinaryGravel": 20000,
+    "ordinaryTile": 12000,
+    "woodDoor": 100000,
+    "woodSheetDoor": 137000,
+    "steelDoor": 91000,
+    "steelWindow": 78000,
+    "aluminumWindow": 89000
+   },
+   "2025-09": {
+    "ordinaryBrick": 156000,
+    "jumhouriBrick": 215000,
+    "thermostone": 1798000,
+    "largeBlock": 634000,
+    "mediumBlock": 544000,
+    "smallBlock": 467000,
+    "ordinaryCement": 110000,
+    "resistantCement": 124000,
+    "whiteCement": 198000,
+    "gypsum": 132000,
+    "rebar": 995000,
+    "blackSand": 16000,
+    "redSand": 22000,
+    "ordinaryGravel": 22000,
+    "ordinaryTile": 12000,
+    "woodDoor": 98000,
+    "woodSheetDoor": 137000,
+    "steelDoor": 90000,
+    "steelWindow": 78000,
+    "aluminumWindow": 89000
+   },
    "2025-10": {
     "ordinaryBrick": 155000,
     "jumhouriBrick": 214000,
@@ -380,10 +455,19 @@
     "basra": 905000,
     "erbil": 917000,
     "sulaymaniyah": 913000
+   },
+   "2026-12-24": {
+    "babil": 910000,
+    "karbala": 910000,
+    "dhiqar": 896000,
+    "basra": 905000,
+    "erbil": 917000,
+    "sulaymaniyah": 913000
    }
   },
   "fx": {
-   "2026-12-23": 1683
+   "2026-12-23": 1683,
+   "2026-12-24": 1683
   }
  },
  "official": {
@@ -763,7 +847,7 @@
  },
  "fx": {
   "usdIqd": 1683,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "https://alhadeedonline.com/en"
  },
  "rebar": {
@@ -3161,5 +3245,5 @@
   "by": "rules",
   "facts": "Official Iraq-wide averages for 2026-11, compared with the month before:\n- Steel door: 103,000 IQD per m², down 6.4%\n- Jumhouri brick: 300,000 IQD per 1,000 pieces, down 6.2%\n- Teak (saj) wood door: 135,000 IQD per m², down 5.6%\n- Black sand: 19,000 IQD per m³, up 5.6%\n- Red sand: 21,000 IQD per m³, down 4.5%\n- Ordinary gravel: 21,000 IQD per m³, down 4.5%\nLatest rebar prices at the mill, IQD per tonne:\n- Hillah: 910,000\n- Karbala: 910,000\n- Nasiriyah: 896,000\n- Basra: 905,000\n- Erbil: 917,000\n- Sulaymaniyah: 913,000"
  },
- "generatedAt": "2026-12-23T15:30:15+03:00"
+ "generatedAt": "2026-12-24T15:38:55+03:00"
 }
