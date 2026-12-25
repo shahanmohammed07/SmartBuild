@@ -48,24 +48,121 @@
   },
   "2025-08": {
    "ai": false
+  },
+  "2025-06": {
+   "ai": false
+  },
+  "2025-05": {
+   "ai": false
+  },
+  "2025-04": {
+   "ai": false
   }
  },
  "status": {
   "official": {
-   "checkedAt": "2026-12-24T15:38:55+03:00",
+   "checkedAt": "2026-12-25T15:25:04+03:00",
    "ok": true,
-   "message": "2025-10: 20 prices, 20 confirmed; 2025-09: 20 prices, 20 confirmed; 2025-08: 20 prices, 20 confirmed; skipped 2025-07: unsupported operand type(s) for /: 'int' and 'NoneType'",
-   "lastSuccess": "2026-12-24T15:38:55+03:00"
+   "message": "2025-06: 20 prices, 20 confirmed; 2025-05: 20 prices, 20 confirmed; 2025-04: 20 prices, 20 confirmed; skipped 2025-07: unsupported operand type(s) for /: 'int' and 'NoneType'",
+   "lastSuccess": "2026-12-25T15:25:04+03:00"
   },
   "rebar": {
-   "checkedAt": "2026-12-24T15:38:55+03:00",
+   "checkedAt": "2026-12-25T15:25:04+03:00",
    "ok": true,
    "message": "20 supplier prices, 6 cities",
-   "lastSuccess": "2026-12-24T15:38:55+03:00"
+   "lastSuccess": "2026-12-25T15:25:04+03:00"
   }
  },
  "history": {
   "national": {
+   "2025-03": {
+    "ordinaryBrick": 159000,
+    "jumhouriBrick": 203000,
+    "thermostone": 1825000,
+    "largeBlock": 641000,
+    "mediumBlock": 546000,
+    "smallBlock": 471000,
+    "ordinaryCement": 109000,
+    "resistantCement": 128000,
+    "whiteCement": 227000,
+    "gypsum": 136000,
+    "rebar": 1039000,
+    "blackSand": 16000,
+    "redSand": 20000,
+    "ordinaryGravel": 20000,
+    "ordinaryTile": 13000,
+    "woodDoor": 98000,
+    "woodSheetDoor": 135000,
+    "steelDoor": 93000,
+    "steelWindow": 80000,
+    "aluminumWindow": 91000
+   },
+   "2025-04": {
+    "ordinaryBrick": 152000,
+    "jumhouriBrick": 203000,
+    "thermostone": 1812000,
+    "largeBlock": 639000,
+    "mediumBlock": 545000,
+    "smallBlock": 468000,
+    "ordinaryCement": 105000,
+    "resistantCement": 126000,
+    "whiteCement": 223000,
+    "gypsum": 138000,
+    "rebar": 1029000,
+    "blackSand": 15000,
+    "redSand": 19000,
+    "ordinaryGravel": 19000,
+    "ordinaryTile": 12000,
+    "woodDoor": 96000,
+    "woodSheetDoor": 143000,
+    "steelDoor": 90000,
+    "steelWindow": 77000,
+    "aluminumWindow": 88000
+   },
+   "2025-05": {
+    "ordinaryBrick": 155000,
+    "jumhouriBrick": 202000,
+    "thermostone": 1887000,
+    "largeBlock": 649000,
+    "mediumBlock": 555000,
+    "smallBlock": 461000,
+    "ordinaryCement": 112000,
+    "resistantCement": 126000,
+    "whiteCement": 216000,
+    "gypsum": 134000,
+    "rebar": 1007000,
+    "blackSand": 15000,
+    "redSand": 20000,
+    "ordinaryGravel": 20000,
+    "ordinaryTile": 12000,
+    "woodDoor": 96000,
+    "woodSheetDoor": 144000,
+    "steelDoor": 90000,
+    "steelWindow": 78000,
+    "aluminumWindow": 89000
+   },
+   "2025-06": {
+    "ordinaryBrick": 156000,
+    "jumhouriBrick": 199000,
+    "thermostone": 1875000,
+    "largeBlock": 647000,
+    "mediumBlock": 556000,
+    "smallBlock": 464000,
+    "ordinaryCement": 111000,
+    "resistantCement": 126000,
+    "whiteCement": 210000,
+    "gypsum": 134000,
+    "rebar": 1000000,
+    "blackSand": 17000,
+    "redSand": 20000,
+    "ordinaryGravel": 20000,
+    "ordinaryTile": 12000,
+    "woodDoor": 100000,
+    "woodSheetDoor": 140000,
+    "steelDoor": 91000,
+    "steelWindow": 78000,
+    "aluminumWindow": 88000
+   },
    "2025-07": {
     "ordinaryBrick": 156000,
     "jumhouriBrick": 204000,
@@ -463,11 +560,20 @@
     "basra": 905000,
     "erbil": 917000,
     "sulaymaniyah": 913000
+   },
+   "2026-12-25": {
+    "babil": 910000,
+    "karbala": 910000,
+    "dhiqar": 896000,
+    "basra": 905000,
+    "erbil": 917000,
+    "sulaymaniyah": 913000
    }
   },
   "fx": {
    "2026-12-23": 1683,
-   "2026-12-24": 1683
+   "2026-12-24": 1683,
+   "2026-12-25": 1683
   }
  },
  "official": {
@@ -847,7 +953,7 @@
  },
  "fx": {
   "usdIqd": 1683,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "source": "https://alhadeedonline.com/en"
  },
  "rebar": {
@@ -3245,5 +3351,5 @@
   "by": "rules",
   "facts": "Official Iraq-wide averages for 2026-11, compared with the month before:\n- Steel door: 103,000 IQD per m², down 6.4%\n- Jumhouri brick: 300,000 IQD per 1,000 pieces, down 6.2%\n- Teak (saj) wood door: 135,000 IQD per m², down 5.6%\n- Black sand: 19,000 IQD per m³, up 5.6%\n- Red sand: 21,000 IQD per m³, down 4.5%\n- Ordinary gravel: 21,000 IQD per m³, down 4.5%\nLatest rebar prices at the mill, IQD per tonne:\n- Hillah: 910,000\n- Karbala: 910,000\n- Nasiriyah: 896,000\n- Basra: 905,000\n- Erbil: 917,000\n- Sulaymaniyah: 913,000"
  },
- "generatedAt": "2026-12-24T15:38:55+03:00"
+ "generatedAt": "2026-12-25T15:25:04+03:00"
 }
