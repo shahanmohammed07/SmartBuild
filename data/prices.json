@@ -57,24 +57,71 @@
   },
   "2025-04": {
    "ai": false
+  },
+  "2025-01": {
+   "ai": false
   }
  },
  "status": {
   "official": {
-   "checkedAt": "2026-12-25T15:25:04+03:00",
+   "checkedAt": "2026-12-26T14:47:57+03:00",
    "ok": true,
-   "message": "2025-06: 20 prices, 20 confirmed; 2025-05: 20 prices, 20 confirmed; 2025-04: 20 prices, 20 confirmed; skipped 2025-07: unsupported operand type(s) for /: 'int' and 'NoneType'",
-   "lastSuccess": "2026-12-25T15:25:04+03:00"
+   "message": "2025-01: 20 prices, 20 confirmed; skipped 2025-07: unsupported operand type(s) for /: 'int' and 'NoneType'; skipped 2025-03: 2025-03: only 15 of 20 prices could be confirmed",
+   "lastSuccess": "2026-12-26T14:47:57+03:00"
   },
   "rebar": {
-   "checkedAt": "2026-12-25T15:25:04+03:00",
+   "checkedAt": "2026-12-26T14:47:57+03:00",
    "ok": true,
    "message": "20 supplier prices, 6 cities",
-   "lastSuccess": "2026-12-25T15:25:04+03:00"
+   "lastSuccess": "2026-12-26T14:47:57+03:00"
   }
  },
  "history": {
   "national": {
+   "2024-12": {
+    "ordinaryBrick": 160000,
+    "jumhouriBrick": 207000,
+    "thermostone": 1900000,
+    "largeBlock": 649000,
+    "mediumBlock": 547000,
+    "smallBlock": 463000,
+    "ordinaryCement": 114000,
+    "resistantCement": 127000,
+    "whiteCement": 211000,
+    "gypsum": 135000,
+    "rebar": 1048000,
+    "blackSand": 15000,
+    "redSand": 19000,
+    "ordinaryGravel": 20000,
+    "ordinaryTile": 13000,
+    "woodDoor": 99000,
+    "woodSheetDoor": 143000,
+    "steelDoor": 93000,
+    "steelWindow": 78000,
+    "aluminumWindow": 87000
+   },
+   "2025-01": {
+    "ordinaryBrick": 160000,
+    "jumhouriBrick": 202000,
+    "thermostone": 1854000,
+    "largeBlock": 639000,
+    "mediumBlock": 546000,
+    "smallBlock": 449000,
+    "ordinaryCement": 118000,
+    "resistantCement": 129000,
+    "whiteCement": 228000,
+    "gypsum": 132000,
+    "rebar": 1049000,
+    "blackSand": 16000,
+    "redSand": 20000,
+    "ordinaryGravel": 20000,
+    "ordinaryTile": 13000,
+    "woodDoor": 97000,
+    "woodSheetDoor": 139000,
+    "steelDoor": 91000,
+    "steelWindow": 77000,
+    "aluminumWindow": 87000
+   },
    "2025-03": {
     "ordinaryBrick": 159000,
     "jumhouriBrick": 203000,
@@ -568,12 +615,21 @@
     "basra": 905000,
     "erbil": 917000,
     "sulaymaniyah": 913000
+   },
+   "2026-12-26": {
+    "babil": 910000,
+    "karbala": 910000,
+    "dhiqar": 896000,
+    "basra": 900000,
+    "erbil": 917000,
+    "sulaymaniyah": 913000
    }
   },
   "fx": {
    "2026-12-23": 1683,
    "2026-12-24": 1683,
-   "2026-12-25": 1683
+   "2026-12-25": 1683,
+   "2026-12-26": 1683
   }
  },
  "official": {
@@ -953,7 +1009,7 @@
  },
  "fx": {
   "usdIqd": 1683,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "source": "https://alhadeedonline.com/en"
  },
  "rebar": {
@@ -975,14 +1031,14 @@
     "suppliers": 1
    },
    "basra": {
-    "amount": 905000,
-    "date": "2026-12-14",
+    "amount": 900000,
+    "date": "2026-12-26",
     "suppliers": 3
    },
    "erbil": {
     "amount": 917000,
     "date": "2026-12-21",
-    "suppliers": 4
+    "suppliers": 5
    },
    "sulaymaniyah": {
     "amount": 913000,
@@ -991,6 +1047,36 @@
    }
   },
   "offers": [
+   {
+    "supplier": "State Company for Iron & Steel",
+    "city": "Basra",
+    "price": 894000,
+    "currency": "IQD",
+    "date": "2026-12-26",
+    "iqd": 894000,
+    "cityId": "basra",
+    "outlier": false
+   },
+   {
+    "supplier": "Van Steel",
+    "city": "Erbil",
+    "price": 995000,
+    "currency": "IQD",
+    "date": "2026-12-14",
+    "iqd": 995000,
+    "cityId": "erbil",
+    "outlier": false
+   },
+   {
+    "supplier": "Star Steel",
+    "city": "Basra",
+    "price": 900000,
+    "currency": "IQD",
+    "date": "2026-12-26",
+    "iqd": 900000,
+    "cityId": "basra",
+    "outlier": false
+   },
    {
     "supplier": "Furat Al-Khair",
     "city": "Nasiriyah",
@@ -1072,16 +1158,6 @@
     "outlier": false
    },
    {
-    "supplier": "Star Steel",
-    "city": "Basra",
-    "price": 905000,
-    "currency": "IQD",
-    "date": "2026-12-14",
-    "iqd": 905000,
-    "cityId": "basra",
-    "outlier": false
-   },
-   {
     "supplier": "Med Steel",
     "city": "Erbil",
     "price": 550,
@@ -1110,26 +1186,6 @@
     "iqd": 910000,
     "cityId": "babil",
     "outlier": false
-   },
-   {
-    "supplier": "State Company for Iron & Steel",
-    "city": "Basra",
-    "price": 905000,
-    "currency": "IQD",
-    "date": "2026-12-14",
-    "iqd": 905000,
-    "cityId": "basra",
-    "outlier": false
-   },
-   {
-    "supplier": "Van Steel",
-    "city": "Erbil",
-    "price": 995,
-    "currency": "USD",
-    "date": "2026-12-14",
-    "iqd": 1674585,
-    "cityId": "erbil",
-    "outlier": true
    },
    {
     "supplier": "Qaiwan Steel",
@@ -2867,8 +2923,8 @@
     "basis": "national"
    },
    "rebar": {
-    "amount": 905000,
-    "date": "2026-12-14",
+    "amount": 900000,
+    "date": "2026-12-26",
     "basis": "live",
     "market": "Basra"
    },
@@ -3349,7 +3405,7 @@
  "note": {
   "text": "In November 2026, 16 official material prices fell, 2 rose and 2 did not change. Rebar at the mill now runs from 896,000 IQD per tonne in Nasiriyah to 917,000 in Erbil.",
   "by": "rules",
-  "facts": "Official Iraq-wide averages for 2026-11, compared with the month before:\n- Steel door: 103,000 IQD per m², down 6.4%\n- Jumhouri brick: 300,000 IQD per 1,000 pieces, down 6.2%\n- Teak (saj) wood door: 135,000 IQD per m², down 5.6%\n- Black sand: 19,000 IQD per m³, up 5.6%\n- Red sand: 21,000 IQD per m³, down 4.5%\n- Ordinary gravel: 21,000 IQD per m³, down 4.5%\nLatest rebar prices at the mill, IQD per tonne:\n- Hillah: 910,000\n- Karbala: 910,000\n- Nasiriyah: 896,000\n- Basra: 905,000\n- Erbil: 917,000\n- Sulaymaniyah: 913,000"
+  "facts": "Official Iraq-wide averages for 2026-11, compared with the month before:\n- Steel door: 103,000 IQD per m², down 6.4%\n- Jumhouri brick: 300,000 IQD per 1,000 pieces, down 6.2%\n- Teak (saj) wood door: 135,000 IQD per m², down 5.6%\n- Black sand: 19,000 IQD per m³, up 5.6%\n- Red sand: 21,000 IQD per m³, down 4.5%\n- Ordinary gravel: 21,000 IQD per m³, down 4.5%\nLatest rebar prices at the mill, IQD per tonne:\n- Hillah: 910,000\n- Karbala: 910,000\n- Nasiriyah: 896,000\n- Basra: 900,000\n- Erbil: 917,000\n- Sulaymaniyah: 913,000"
  },
- "generatedAt": "2026-12-25T15:25:04+03:00"
+ "generatedAt": "2026-12-26T14:47:57+03:00"
 }
