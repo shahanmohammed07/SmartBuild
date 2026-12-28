@@ -64,16 +64,16 @@
  },
  "status": {
   "official": {
-   "checkedAt": "2026-12-27T14:55:17+03:00",
+   "checkedAt": "2026-12-28T17:35:32+03:00",
    "ok": true,
    "message": "skipped 2025-07: unsupported operand type(s) for /: 'int' and 'NoneType'; skipped 2025-03: 2025-03: only 15 of 20 prices could be confirmed",
-   "lastSuccess": "2026-12-27T14:55:17+03:00"
+   "lastSuccess": "2026-12-28T17:35:32+03:00"
   },
   "rebar": {
-   "checkedAt": "2026-12-27T14:55:17+03:00",
+   "checkedAt": "2026-12-28T17:35:32+03:00",
    "ok": true,
    "message": "20 supplier prices, 6 cities",
-   "lastSuccess": "2026-12-27T14:55:17+03:00"
+   "lastSuccess": "2026-12-28T17:35:32+03:00"
   }
  },
  "history": {
@@ -631,6 +631,14 @@
     "basra": 900000,
     "erbil": 919000,
     "sulaymaniyah": 910500
+   },
+   "2026-12-28": {
+    "babil": 910000,
+    "karbala": 910000,
+    "dhiqar": 896000,
+    "basra": 900000,
+    "erbil": 919000,
+    "sulaymaniyah": 914500
    }
   },
   "fx": {
@@ -638,7 +646,8 @@
    "2026-12-24": 1683,
    "2026-12-25": 1683,
    "2026-12-26": 1683,
-   "2026-12-27": 1686
+   "2026-12-27": 1686,
+   "2026-12-28": 1686
   }
  },
  "official": {
@@ -1018,7 +1027,7 @@
  },
  "fx": {
   "usdIqd": 1686,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "source": "https://alhadeedonline.com/en"
  },
  "rebar": {
@@ -1050,21 +1059,21 @@
     "suppliers": 5
    },
    "sulaymaniyah": {
-    "amount": 910500,
-    "date": "2026-12-16",
-    "suppliers": 7
+    "amount": 914500,
+    "date": "2026-12-27",
+    "suppliers": 8
    }
   },
   "offers": [
    {
     "supplier": "Mass Steel",
     "city": "Sulaymaniyah",
-    "price": 1020000000,
+    "price": 1020000,
     "currency": "IQD",
     "date": "2026-12-27",
-    "iqd": 1020000000,
+    "iqd": 1020000,
     "cityId": "sulaymaniyah",
-    "outlier": true
+    "outlier": false
    },
    {
     "supplier": "State Company for Iron & Steel",
@@ -3251,8 +3260,8 @@
     "basis": "national"
    },
    "rebar": {
-    "amount": 910500,
-    "date": "2026-12-16",
+    "amount": 914500,
+    "date": "2026-12-27",
     "basis": "live",
     "market": "Sulaymaniyah"
    },
@@ -3354,8 +3363,8 @@
     "basis": "national"
    },
    "rebar": {
-    "amount": 910500,
-    "date": "2026-12-16",
+    "amount": 914500,
+    "date": "2026-12-27",
     "basis": "nearest",
     "market": "Sulaymaniyah"
    },
@@ -3414,7 +3423,7 @@
  "note": {
   "text": "In November 2026, 16 official material prices fell, 2 rose and 2 did not change. Rebar at the mill now runs from 896,000 IQD per tonne in Nasiriyah to 919,000 in Erbil.",
   "by": "rules",
-  "facts": "Official Iraq-wide averages for 2026-11, compared with the month before:\n- Steel door: 103,000 IQD per m², down 6.4%\n- Jumhouri brick: 300,000 IQD per 1,000 pieces, down 6.2%\n- Teak (saj) wood door: 135,000 IQD per m², down 5.6%\n- Black sand: 19,000 IQD per m³, up 5.6%\n- Red sand: 21,000 IQD per m³, down 4.5%\n- Ordinary gravel: 21,000 IQD per m³, down 4.5%\nLatest rebar prices at the mill, IQD per tonne:\n- Hillah: 910,000\n- Karbala: 910,000\n- Nasiriyah: 896,000\n- Basra: 900,000\n- Erbil: 919,000\n- Sulaymaniyah: 910,500"
+  "facts": "Official Iraq-wide averages for 2026-11, compared with the month before:\n- Steel door: 103,000 IQD per m², down 6.4%\n- Jumhouri brick: 300,000 IQD per 1,000 pieces, down 6.2%\n- Teak (saj) wood door: 135,000 IQD per m², down 5.6%\n- Black sand: 19,000 IQD per m³, up 5.6%\n- Red sand: 21,000 IQD per m³, down 4.5%\n- Ordinary gravel: 21,000 IQD per m³, down 4.5%\nLatest rebar prices at the mill, IQD per tonne:\n- Hillah: 910,000\n- Karbala: 910,000\n- Nasiriyah: 896,000\n- Basra: 900,000\n- Erbil: 919,000\n- Sulaymaniyah: 914,500"
  },
- "generatedAt": "2026-12-27T14:55:17+03:00"
+ "generatedAt": "2026-12-28T17:35:32+03:00"
 }
