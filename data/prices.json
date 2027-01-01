@@ -64,16 +64,16 @@
  },
  "status": {
   "official": {
-   "checkedAt": "2026-12-31T16:17:29+03:00",
+   "checkedAt": "2027-01-01T16:49:10+03:00",
    "ok": true,
    "message": "skipped 2025-07: unsupported operand type(s) for /: 'int' and 'NoneType'; skipped 2025-03: 2025-03: only 15 of 20 prices could be confirmed",
-   "lastSuccess": "2026-12-31T16:17:29+03:00"
+   "lastSuccess": "2027-01-01T16:49:10+03:00"
   },
   "rebar": {
-   "checkedAt": "2026-12-31T16:17:29+03:00",
+   "checkedAt": "2027-01-01T16:49:10+03:00",
    "ok": true,
    "message": "20 supplier prices, 6 cities",
-   "lastSuccess": "2026-12-31T16:17:29+03:00"
+   "lastSuccess": "2027-01-01T16:49:10+03:00"
   }
  },
  "history": {
@@ -663,6 +663,14 @@
     "basra": 900000,
     "erbil": 919000,
     "sulaymaniyah": 914500
+   },
+   "2027-01-01": {
+    "babil": 910000,
+    "karbala": 910000,
+    "dhiqar": 896000,
+    "basra": 900000,
+    "erbil": 919000,
+    "sulaymaniyah": 914500
    }
   },
   "fx": {
@@ -674,7 +682,8 @@
    "2026-12-28": 1686,
    "2026-12-29": 1686,
    "2026-12-30": 1686,
-   "2026-12-31": 1686
+   "2026-12-31": 1686,
+   "2027-01-01": 1686
   }
  },
  "official": {
@@ -1054,7 +1063,7 @@
  },
  "fx": {
   "usdIqd": 1686,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "source": "https://alhadeedonline.com/en"
  },
  "rebar": {
@@ -3452,5 +3461,5 @@
   "by": "rules",
   "facts": "Official Iraq-wide averages for 2026-11, compared with the month before:\n- Steel door: 103,000 IQD per m², down 6.4%\n- Jumhouri brick: 300,000 IQD per 1,000 pieces, down 6.2%\n- Teak (saj) wood door: 135,000 IQD per m², down 5.6%\n- Black sand: 19,000 IQD per m³, up 5.6%\n- Red sand: 21,000 IQD per m³, down 4.5%\n- Ordinary gravel: 21,000 IQD per m³, down 4.5%\nLatest rebar prices at the mill, IQD per tonne:\n- Hillah: 910,000\n- Karbala: 910,000\n- Nasiriyah: 896,000\n- Basra: 900,000\n- Erbil: 919,000\n- Sulaymaniyah: 914,500"
  },
- "generatedAt": "2026-12-31T16:17:29+03:00"
+ "generatedAt": "2027-01-01T16:49:10+03:00"
 }
